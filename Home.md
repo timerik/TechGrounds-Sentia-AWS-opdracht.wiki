@@ -68,7 +68,7 @@ There is a hard requirement for exporting all application and infrastructure log
 
 
 ### Customer - To Be
-- Deliver Infrastructure as Code (IaC) in Azure or AWS.  
+- Deliver **I**nfrastructure **a**s **C**ode (IaC) in Azure or AWS.  
 **Choosen:** AWS as we have little knowledge of AWS and no knowledge of Azure.
 
 The solution needs to:

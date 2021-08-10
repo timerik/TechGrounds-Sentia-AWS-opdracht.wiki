@@ -108,7 +108,7 @@ Only the (AWS) documentation was (for us) not sufficient enough to master the wa
 
 ## Team We Are The Champions - Cloud cohort5
 
-Teammembers:  
+**Teammembers:**  
 Antony ter Horst  
 Sandeep Budhram  
 Erik Tim  

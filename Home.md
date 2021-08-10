@@ -19,20 +19,21 @@ Find the scenario in the link below:
 
 https://github.com/sentialabs/public-cloud-recruitment/blob/master/ASSIGNEMENT.md
 
-We are making one change to the above assignment: please use a DynamoDB table instead of an ElasticSearch cluster.
-Company policies:
-Teams must work using the scrum methodology, including all the rituals and meetings.
-For new teams, one developer is chosen as scrum master. This is a double role, so they are developer and scrum master at the same time. They remain scrum master for the entire duration of the project. A scrum master gets a 50% pay raise (for a total of €0 x 150% = €0).
-Your Learning Coach is the product owner. 
-Resources must be tagged properly with the following tags. Resources that are not properly tagged might randomly get deleted. The Cloud Team is not responsible for any lost data when you do not comply with these rules.
+**We are making one change to the above assignment: please use a DynamoDB table instead of an ElasticSearch cluster.**
 
-Key
-Value
-Project
-devops
-Team
-<your team name here>
+_Company policies:_
+- Teams must work using the scrum methodology, including all the rituals and meetings.
+- For new teams, one developer is chosen as scrum master. This is a double role, so they are developer and scrum master at the same time. They remain 
+  scrum master for the entire duration of the project. A scrum master gets a 50% pay raise (for a total of €0 x 150% = €0).
+- Your Learning Coach is the product owner. 
+- Resources must be tagged properly with the following tags. Resources that are not properly tagged might randomly get deleted. The Cloud Team is not 
+  responsible for any lost data when you do not comply with these rules.
 
+**Key     Value**
+Project   devops
+Team      <your team name here>
 
-Deliverables:
+_Deliverables:_
 The deliverables are listed in the assignment in github. Additionally, your team has to do a short presentation (ca. 10-15 mins) on the final product at the end of the third week.
+
+***

@@ -30,11 +30,11 @@ _Company policies:_
 - Resources must be tagged properly with the following tags. Resources that are not properly tagged might randomly get deleted. The Cloud Team is not 
   responsible for any lost data when you do not comply with these rules.
 
-**Key             Value**
+**Key             Value**  
 
-Project           devops
+Project           devops  
 
-Team              your team name here
+Team              your team name here  
 
 
 _Deliverables:_
@@ -78,30 +78,23 @@ The solution needs to:
 - (must) utilize managed services as much as possible.  
 **Choosen:** using Beanstalk , DocumentDB, CloudWatch, Lambda, Althena and QuickSight  
 
+- (nice to have) be modernized during this migration in terms of infrastucture technologies used.  
+- **Choosen:** _we did not pay attention to this aspect_  
 
-
-Beanstalk -                                               NodeJS application behind an NGINX reverse proxy
-
-DocumentDB -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)
-
-CloudWatch -                                              monitors service health
-
-Lambda (EventAnalyser), Althena and QuickSight -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard
-
-Lambda (cronjobs)                                         handling of the cronjobs
-
-
-
-- (nice to have) be modernized during this migration in terms of infrastucture technologies used.``
-- **Choosen:** _we did not pay attention to this aspect_
-
-
-- Cost optimization should be applied when necessarty, even if a few application related modifications are necessary.``
+- Cost optimization should be applied when necessarty, even if a few application related modifications are necessary.  
 - **Choosen:** _we did not pay much attention to this aspect_
            Only: MongoDB could be replaces by DocumentDB
    
-
-- Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction.``
+- Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction.  
 - **Choosen:** The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags 
-    in the CF template can be chosen which environment to deploy. 
+    in the CF template can be chosen which environment to deploy.   
+
+
+Beanstalk -                                               NodeJS application behind an NGINX reverse proxy  
+DocumentDB -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)  
+CloudWatch -                                              monitors service health  
+Lambda (EventAnalyser), Althena and QuickSight -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard  
+Lambda (cronjobs)                                         handling of the cronjobs  
+
+
 

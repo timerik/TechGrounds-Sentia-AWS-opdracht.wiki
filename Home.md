@@ -34,6 +34,7 @@ _Company policies:_
 Project  -                             devops  
 Team     -                              your team name here  
 
+_Above tagging is only applicable when the TG EDU AWS environment is used. It's not applicable when using your own AWS account.__
 
 _Deliverables:_
 The deliverables are listed in the assignment in github. Additionally, your team has to do a short presentation (ca. 10-15 mins) on the final product at the end of the third week.
@@ -81,16 +82,34 @@ The solution needs to:
 
 - Cost optimization should be applied when necessarty, even if a few application related modifications are necessary.  
   **Choosen:** _we did not pay much attention to this aspect_
-           Only: MongoDB could be replaces by DocumentDB
+           _Only: MongoDB could be replaces by DocumentDB_
+
+- MongoDB cluster for storing (application)data  
+  **Choosen:** DocumentDB will handle this  
+
+- FTP server for document storage. 
+  **Choosen:** sFTP function to upload to DocumentDB  
+
+- cron server; mostly Bash and Python scripts, relevant to a small amount of jobs that need to be executed a few times per day (no more than once per 
+  hour).  
+  **Choosen:** Lambda function to handle cron  
+
+- There is a **hard requirement** for exporting all application and infrastructure logs to an ElasticSearch Cluster.  
+  _Modification was that TechGrounds not supports ElasticSearch cluster; instead DynamoDB was proposed._
+  **Choosen:** using of AWS Althena and AWS QuickSight (not explicitly discussed withe the Product Owner)  
+
+- The customer needs to have access to the Kibana dashboard within their headquarters but the cluster/dashboard should not be publically accessible.  
+  **Choosen:** VirtualPrivateGateway (VPG) to enable only customer to access the **QuickSight dashboard.**  
    
-- Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction.  
+- Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction. 
+  The customer currently has 3 environements, namely Test, Acceptance and Production.
   **Choosen:** The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags 
     in the CF template can be chosen which environment to deploy.  
 
-
 ### Choosen Managed Services:  
 **Beanstalk** -                                               webserver based on a NodeJS application behind an NGINX reverse proxy  
-**DocumentDB** -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)  
+**DocumentDB** -                                              replaces the MonogDB cluster for storing application data and for document storage (sftp 
+                                                              upload)  
 **CloudWatch** -                                              monitors service health  
 **Lambda (EventAnalyser), Althena and QuickSight** -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard  
 **Lambda (Cronjobs)** -                                       handling of the cronjobs  
@@ -100,7 +119,7 @@ The solution needs to:
 
 We spend quite a lot of time on exploring how to build the solution in AWS. There are 2 ways of building: using CDK (code development kit) or building the IaC template using CloudFormation. 
 
-Only the (AWS) documentation was (for us) not sufficient enough to master the way to build this solution in a CF template. That's why we invested in 2 online Udemy AWS courses:
+The (AWS) documentation alone was (for us) not sufficient enough to master the way to build this solution in a CF template. That's why we invested in 2 online Udemy AWS courses:
  1. AWS Cloud Developer (chapter X is about CF)
  2. AWS CloudFormation Masterclass for more detailed information
 

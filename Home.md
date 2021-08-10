@@ -73,7 +73,7 @@ There is a hard requirement for exporting all application and infrastructure log
 
 The solution needs to:
 - (must) be scalable and flexible.
-- **Choosen:** building it in the Cloud (AWS) making use of as much managed services as possible, makes it, per defenition, scalable and flexible!
+- **Choosen:** Building it in the Cloud (AWS) making use of as much managed services as possible, makes it, per defenition, scalable and flexible!
 
 
 - (must) utilize managed services as much as possible.

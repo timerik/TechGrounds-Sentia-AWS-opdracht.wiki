@@ -26,7 +26,7 @@ _Company policies:_
 - Teams must work using the scrum methodology, including all the rituals and meetings.
 - For new teams, one developer is chosen as scrum master. This is a double role, so they are developer and scrum master at the same time. They remain 
   scrum master for the entire duration of the project. A scrum master gets a 50% pay raise (for a total of €0 x 150% = €0).
-- Your Learning Coach is the product owner. 
+- Your Learning Coach is the Product Owner. 
 - Resources must be tagged properly with the following tags. Resources that are not properly tagged might randomly get deleted. The Cloud Team is not 
   responsible for any lost data when you do not comply with these rules.
 
@@ -68,15 +68,15 @@ There is a hard requirement for exporting all application and infrastructure log
 
 
 ### Customer - To Be
-- Deliver Infrastructure as Code (IaC) in Azure or AWS.``
+- Deliver Infrastructure as Code (IaC) in Azure or AWS.  
 **Choosen:** AWS as we have little knowledge of AWS and no knowledge of Azure.
 
 The solution needs to:
-- (must) be scalable and flexible.``
+- (must) be scalable and flexible.  
 **Choosen:** Building it in the Cloud (AWS) making use of as much managed services as possible, makes it, per defenition, scalable and flexible!
 
-- (must) utilize managed services as much as possible.``
-**Choosen:** using Beanstalk , DocumentDB, CloudWatch, Lambda, Althena and QuickSight
+- (must) utilize managed services as much as possible.  
+**Choosen:** using Beanstalk , DocumentDB, CloudWatch, Lambda, Althena and QuickSight  
 
 
 

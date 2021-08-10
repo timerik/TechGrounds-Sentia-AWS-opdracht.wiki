@@ -46,4 +46,4 @@ The deliverables are listed in the assignment in github. Additionally, your team
 
 See the picture below:
 
-![Designplaatje devops project](https://imgur.com/a/t4bdbbU)
+![Designplaatje devops project](https://i.imgur.com/0QNGyIx.jpeg)

@@ -79,14 +79,14 @@ The solution needs to:
 **Choosen:** using Beanstalk , DocumentDB, CloudWatch, Lambda, Althena and QuickSight  
 
 - (nice to have) be modernized during this migration in terms of infrastucture technologies used.  
-- **Choosen:** _we did not pay attention to this aspect_  
+  **Choosen:** _we did not pay attention to this aspect_  
 
 - Cost optimization should be applied when necessarty, even if a few application related modifications are necessary.  
-- **Choosen:** _we did not pay much attention to this aspect_
+  **Choosen:** _we did not pay much attention to this aspect_
            Only: MongoDB could be replaces by DocumentDB
    
 - Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction.  
-- **Choosen:** The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags 
+  **Choosen:** The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags 
     in the CF template can be chosen which environment to deploy.   
 
 

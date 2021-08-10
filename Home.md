@@ -30,8 +30,11 @@ _Company policies:_
   responsible for any lost data when you do not comply with these rules.
 
 **Key     Value**
+
 Project   devops
+
 Team      <your team name here>
+
 
 _Deliverables:_
 The deliverables are listed in the assignment in github. Additionally, your team has to do a short presentation (ca. 10-15 mins) on the final product at the end of the third week.

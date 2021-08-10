@@ -12,6 +12,7 @@ In this project, the work environment is as real as possible. That means you hav
 Keep in mind that reading up on a certain technology or concept is called ‘researching’, and it is productive, even if you’re not actively building something.
 
 The project is a real assessment done by Sentia, one of our hiring partners. By using this assessment as our project, you will learn what is required as a cloud consultant or cloud developer.
+
 In addition to the assessment listed below, you will work in a scrum team with 1-week sprints, following all the rituals and meetings. Before you start, make sure to take enough time in the sprint planning to plan the process.
 
 _Scenario:_
@@ -40,3 +41,8 @@ _Deliverables:_
 The deliverables are listed in the assignment in github. Additionally, your team has to do a short presentation (ca. 10-15 mins) on the final product at the end of the third week.
 
 ***
+
+## High level design
+
+Below the high-level picture:
+

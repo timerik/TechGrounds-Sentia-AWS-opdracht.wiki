@@ -91,7 +91,7 @@ The solution needs to:
 
 
 ### Choosen Managed Services:  
-**Beanstalk** -                                               NodeJS application behind an NGINX reverse proxy  
+**Beanstalk** -                                               webserver based on a NodeJS application behind an NGINX reverse proxy  
 **DocumentDB** -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)  
 **CloudWatch** -                                              monitors service health  
 **Lambda (EventAnalyser), Althena and QuickSight** -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard  
@@ -101,4 +101,8 @@ The solution needs to:
 ## Approach
 
 We spend quite a lot of time on exploring how to build the solution in AWS. There are 2 ways of building: using CDK (code development kit) or building the IaC template using CloudFormation. 
+
+Only the (AWS) documentation was (for us) not sufficient enough to master the way to build this solution in a CF template. That's why we invested in 2 online Udemy AWS trainings:
+- AWS Cloud Developer (chapter X is about CF)
+- AWS CloudFormation Masterclass for more detailed information
 

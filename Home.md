@@ -90,12 +90,12 @@ The solution needs to:
     in the CF template can be chosen which environment to deploy.  
 
 
-## Choosen Managed Services:  
-Beanstalk -                                               NodeJS application behind an NGINX reverse proxy  
-DocumentDB -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)  
-CloudWatch -                                              monitors service health  
-Lambda (EventAnalyser), Althena and QuickSight -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard  
-Lambda (cronjobs)                                         handling of the cronjobs  
+### Choosen Managed Services:  
+**Beanstalk** -                                               NodeJS application behind an NGINX reverse proxy  
+**DocumentDB** -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)  
+**CloudWatch** -                                              monitors service health  
+**Lambda (EventAnalyser), Althena and QuickSight** -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard  
+**Lambda (Cronjobs)** -                                           handling of the cronjobs  
 
 
 

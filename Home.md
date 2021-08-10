@@ -47,3 +47,11 @@ The deliverables are listed in the assignment in github. Additionally, your team
 See the picture below:
 
 ![Designplaatje devops project](https://i.imgur.com/0QNGyIx.jpeg)
+
+
+Zo ziet het dan uit in CloudFormation:
+
+![Plaatje in CloudFormation](https://i.imgur.com/ABPNlF1.png)
+
+
+## Design considerations

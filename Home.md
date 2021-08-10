@@ -31,7 +31,8 @@ _Company policies:_
 
 **Key             Value**
 Project           devops
-Team              <your team name here>
+
+Team              your team name here
 
 
 _Deliverables:_

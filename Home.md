@@ -75,8 +75,10 @@ The solution needs to:
 - (must) be scalable and flexible.
 - **Choosen:** building it in the Cloud (AWS) making use of as much managed services as possible, makes it, per defenition, scalable and flexible!
 
+
 - (must) utilize managed services as much as possible.
 - **Choosen:** using Beanstalk , DocumentDB, CloudWatch, Lambda, Althena and QuickSight
+
 
 
 Beanstalk -                                               NodeJS application behind an NGINX reverse proxy
@@ -90,16 +92,19 @@ Lambda (EventAnalyser), Althena and QuickSight -          replaces the ElasticSe
 Lambda (cronjobs)                                         handling of the cronjobs
 
 
+
 - (nice to have) be modernized during this migration in terms of infrastucture technologies used.
 - **Choosen:** _we did not pay attention to this aspect_
+
 
 - Cost optimization should be applied when necessarty, even if a few application related modifications are necessary. 
 - **Choosen:** _we did not pay much attention to this aspect_
            Only: MongoDB could be replaces by DocumentDB
    
+
 - Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction.
-- **Choosen:** The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags in
-           the CF template can be chosen which environment to deploy. 
+- **Choosen:** The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags 
+    in the CF template can be chosen which environment to deploy. 
 
 
 

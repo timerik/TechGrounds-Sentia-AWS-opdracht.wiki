@@ -46,9 +46,4 @@ The deliverables are listed in the assignment in github. Additionally, your team
 
 See the picture below:
 
-![Designplaatje devops project Sentia](https://imgur.com/a/tMI6ixl)
-
-
-
-
-![High level plaatje Sentia](https://imgur.com/a/rchTT6H)
+![Designplaatje devops project](https://imgur.com/a/t4bdbbU)

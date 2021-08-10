@@ -44,6 +44,3 @@ The deliverables are listed in the assignment in github. Additionally, your team
 
 ## High level design
 
-Below the high-level picture:
-
-![](file:///D:/Designplaatje%20devops%20project-html.MHT)

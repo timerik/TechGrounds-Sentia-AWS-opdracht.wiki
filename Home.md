@@ -30,10 +30,9 @@ _Company policies:_
 - Resources must be tagged properly with the following tags. Resources that are not properly tagged might randomly get deleted. The Cloud Team is not 
   responsible for any lost data when you do not comply with these rules.
 
-**Key**                     **Value**  
--------------------------------------
-Project                     devops  
-Team                        your team name here  
+**Key**                               **Value**  
+Project                                 devops  
+Team                                    your team name here  
 
 
 _Deliverables:_

@@ -59,6 +59,15 @@ This is what it looks like in CloudFormation:
 **Note:**
 The process or procedure itself of migration from the on-premises equipment towards the Cloud, **is out of scope**.
 
+### Customer - As Is
+customer facing web application on their on premise emnvironment based on a NodeJS application behind an NGINX reverse proxy. They are ustilizing a MongoDB cluster for storing data as well as an FTP server for document storage. They also maintain a cron server, mostly Bash and Python scripts, relevant to a small amount of jobs that need to be executed a few times per day (no more than once per hour). All the above services are hosted on several virtual machines.
+
+Finally, the customer currently has 3 environements, namely Test, Acceptance and Production.
+
+There is a hard requirement for exporting all application and infrastructure logs to an ElasticSearch Cluster. The customer needs to have access to the Kibana dashboard within their headquarters but the cluster/dashboard should not be publically accessible.
+
+
+
 - Deliver Infrastructure as Code (IaC) in Azure or AWS.
 - Choosen: AWS as we have little knowledge of AWS and no knowledge of Azure.
 
@@ -69,11 +78,17 @@ The solution needs to:
 - (must) utilize managed services as much as possible.
 - Choosen: using Beanstalk , DocumentDB, CloudWatch, Lambda, Althena and QuickSight
 
+
 Beanstalk -                                               NodeJS application behind an NGINX reverse proxy
+
 DocumentDB -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)
+
 CloudWatch -                                              monitors service health
+
 Lambda (EventAnalyser), Althena and QuickSight -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard
+
 Lambda (cronjobs)                                         handling of the cronjobs
+
 
 - (nice to have) be modernized during this migration in terms of infrastucture technologies used.
 - Choosen: _we did not pay attention to this aspect_
@@ -81,14 +96,12 @@ Lambda (cronjobs)                                         handling of the cronjo
 - Cost optimization should be applied when necessarty, even if a few application related modifications are necessary. 
 - Choosen: _we did not pay much attention to this aspect_
            Only: MongoDB could be replaces by DocumentDB
-
+   
 - Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction.
-- Choosen: 
-customer facing web application on their on premise emnvironment based on a NodeJS application behind an NGINX reverse proxy. They are ustilizing a MongoDB cluster for storing data as well as an FTP server for document storage. They also maintain a cron server, mostly Bash and Python scripts, relevant to a small amount of jobs that need to be executed a few times per day (no more than once per hour). All the above services are hosted on several virtual machines.
+- Choosen: The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags in
+           the CF template can be chosen which environment to deploy. 
 
-Finally, the customer currently has 3 environements, namely Test, Acceptance and Production.
 
-There is a hard requirement for exporting all application and infrastructure logs to an ElasticSearch Cluster. The customer needs to have access to the Kibana dashboard within their headquarters but the cluster/dashboard should not be publically accessible.
 
 
 

@@ -46,4 +46,4 @@ The deliverables are listed in the assignment in github. Additionally, your team
 
 See the picture below:
 
-https://imgur.com/a/huKEtr2
+![](https://imgur.com/a/huKEtr2)

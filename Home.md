@@ -42,8 +42,10 @@ The deliverables are listed in the assignment in github. Additionally, your team
 
 ***
 
-## High level design
+## High level design![](https://nl.pinterest.com/pin/513903007479631372/)
 
 See the picture below:
+
+![](https://nl.pinterest.com/pin/513903007479631372/)
 
 ![](https://imgur.com/a/rchTT6H)

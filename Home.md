@@ -46,4 +46,7 @@ The deliverables are listed in the assignment in github. Additionally, your team
 
 See the picture below:
 
+![plaatje hondje](https://nl.pinterest.com/pin/513903007479631372/)
+
+
 ![High level plaatje Sentia](https://imgur.com/a/rchTT6H)

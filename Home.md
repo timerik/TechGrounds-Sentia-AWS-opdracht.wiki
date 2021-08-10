@@ -69,15 +69,15 @@ There is a hard requirement for exporting all application and infrastructure log
 
 ### Customer - To Be
 - Deliver Infrastructure as Code (IaC) in Azure or AWS.
-- **Choosen:** AWS as we have little knowledge of AWS and no knowledge of Azure.
+**Choosen:** AWS as we have little knowledge of AWS and no knowledge of Azure.
 
 The solution needs to:
 - (must) be scalable and flexible.
-- **Choosen:** Building it in the Cloud (AWS) making use of as much managed services as possible, makes it, per defenition, scalable and flexible!
+**Choosen:** Building it in the Cloud (AWS) making use of as much managed services as possible, makes it, per defenition, scalable and flexible!
 
 
 - (must) utilize managed services as much as possible.
-- **Choosen:** using Beanstalk , DocumentDB, CloudWatch, Lambda, Althena and QuickSight
+**Choosen:** using Beanstalk , DocumentDB, CloudWatch, Lambda, Althena and QuickSight
 
 
 

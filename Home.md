@@ -87,9 +87,10 @@ The solution needs to:
    
 - Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction.  
   **Choosen:** The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags 
-    in the CF template can be chosen which environment to deploy.   
+    in the CF template can be chosen which environment to deploy.  
 
 
+## Choosen Managed Services:  
 Beanstalk -                                               NodeJS application behind an NGINX reverse proxy  
 DocumentDB -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)  
 CloudWatch -                                              monitors service health  

@@ -49,7 +49,7 @@ See the picture below:
 ![Designplaatje devops project](https://i.imgur.com/0QNGyIx.jpeg)
 
 
-Zo ziet het dan uit in CloudFormation:
+This is what it looks like in CloudFormation:
 
 ![Plaatje in CloudFormation](https://i.imgur.com/ABPNlF1.png)
 

@@ -44,3 +44,6 @@ The deliverables are listed in the assignment in github. Additionally, your team
 
 ## High level design
 
+See the picture below:
+
+https://imgur.com/a/huKEtr2

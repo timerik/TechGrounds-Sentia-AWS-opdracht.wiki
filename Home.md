@@ -1,4 +1,4 @@
-# Welcome to the TechGrounds-Sentia-AWS-opdracht wiki!
+![Designplaatje devops project](https://imgur.com/a/t4bdbbU)# Welcome to the TechGrounds-Sentia-AWS-opdracht wiki!
 
 **Assignment formulated by TechGrounds:**
 

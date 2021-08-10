@@ -107,7 +107,10 @@ Only the (AWS) documentation was (for us) not sufficient enough to master the wa
  2. AWS CloudFormation Masterclass for more detailed information
 
 ## Team We Are The Champions - Cloud cohort5
-Antony ter Horst
-Sandeep Budhram
-Erik Tim
-Antonio Geraldo
+
+Teammembers:  
+Antony ter Horst  
+Sandeep Budhram  
+Erik Tim  
+Antonio Geraldo  
+

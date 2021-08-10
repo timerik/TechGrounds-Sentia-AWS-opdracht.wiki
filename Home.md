@@ -55,3 +55,15 @@ This is what it looks like in CloudFormation:
 
 
 ## Design considerations
+
+**Note:**
+The process or procedure itself of migration from the on-premises equipment towards the Cloud, **is out of scope**.
+
+- Deliver Infrastructure as Code (IaC) in Azure or AWS.
+- Choosen: AWS as we have little knowledge of AWS and no knowledge of Azure.
+
+Must have
+
+Nice to have
+
+should have

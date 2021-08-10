@@ -1,4 +1,4 @@
-![Designplaatje devops project](https://imgur.com/a/t4bdbbU)# Welcome to the TechGrounds-Sentia-AWS-opdracht wiki!
+# Welcome to the TechGrounds-Sentia-AWS-opdracht wiki!
 
 **Assignment formulated by TechGrounds:**
 
@@ -95,7 +95,10 @@ The solution needs to:
 **DocumentDB** -                                              replaces the MonogDB clusterstoring application data and for document storage (sftp upload)  
 **CloudWatch** -                                              monitors service health  
 **Lambda (EventAnalyser), Althena and QuickSight** -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard  
-**Lambda (Cronjobs)** -                                           handling of the cronjobs  
+**Lambda (Cronjobs)** -                                       handling of the cronjobs  
 
 
+## Approach
+
+We spend quite a lot of time on exploring how to build the solution in AWS. There are 2 ways of building: using CDK (code development kit) or building the IaC template using CloudFormation. 
 

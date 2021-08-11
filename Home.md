@@ -141,16 +141,11 @@ Update requires: Replacement
 
 ### Internet Gateway (line 406 in template)  
 
-
-
-
-
-
-
-
-
-
-
+Tags  
+Any tags to assign to the internet gateway.  
+Required: No  
+Type: List of Tag  
+Update requires: No interruption  
 
 
 ### DocumentDB required properties (line 426 in template)  
@@ -164,9 +159,6 @@ Cannot be a reserved word for the chosen database engine
 **Required: Conditional**  
 Type: String  
 Update requires: Replacement  
-
-
-
 
 
 ## Team We Are The Champions - Cloud cohort5

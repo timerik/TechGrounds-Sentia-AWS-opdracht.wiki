@@ -130,7 +130,7 @@ Below the high-level template. The properties of the resources (starting from li
 
 https://pastebin.com/TGFGwLvq  
 
-### VPC required properties  
+### VPC required properties (line 395 in template)    
 
 CidrBlock  
 The primary IPv4 CIDR block for the VPC.  
@@ -138,10 +138,25 @@ Required: Yes
 Type: String  
 Update requires: Replacement  
 
+### DocumentDB required properties (line 426 in template)  
+
+MasterUsername  
+The name of the master user for the cluster  
+Constraints:  
+Must be from 1 to 63 letters or numbers  
+The first character must be a letter  
+Cannot be a reserved word for the chosen database engine  
+**Required: Conditional**  
+Type: String  
+Update requires: Replacement  
+
+
+
+
 
 ## Team We Are The Champions - Cloud cohort5
 
-**Teammembers:**  
+**Team-members:**  
 Antony ter Horst  
 Sandeep Budhram  
 Erik Tim  

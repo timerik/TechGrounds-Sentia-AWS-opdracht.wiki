@@ -121,7 +121,21 @@ We spend quite a lot of time on exploring how to build the solution in AWS. Ther
 
 The (AWS) documentation alone was (for us) not sufficient enough to master the way to build this solution in a CF template. That's why we invested in 2 online Udemy AWS courses:
  1. AWS Cloud Developer (chapter X is about CF)
- 2. AWS CloudFormation Masterclass for more detailed information
+ 2. AWS CloudFormation Masterclass for more detailed information  
+
+
+## CloudFormation Template  
+
+Below the high-level template. The properties of the resources still needs to further detailed.
+
+
+
+
+
+
+
+
+
 
 ## Team We Are The Champions - Cloud cohort5
 

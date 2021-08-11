@@ -126,13 +126,9 @@ The (AWS) documentation alone was (for us) not sufficient enough to master the w
 
 ## CloudFormation Template  
 
-Below the high-level template. The properties of the resources still needs to further detailed.  
+Below the high-level template. The properties of the resources (starting from line 393) still needs to be further detailed.  
 
 https://pastebin.com/TGFGwLvq  
-
-
-
-
 
 
 ## Team We Are The Champions - Cloud cohort5

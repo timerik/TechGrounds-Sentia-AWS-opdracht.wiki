@@ -134,7 +134,7 @@ https://pastebin.com/TGFGwLvq
 
 CidrBlock  
 The primary IPv4 CIDR block for the VPC.  
-Required: Yes  
+**Required: Yes  **
 Type: String  
 Update requires: Replacement  
 

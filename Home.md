@@ -138,6 +138,21 @@ The primary IPv4 CIDR block for the VPC.
 Type: String  
 Update requires: Replacement  
 
+
+### Internet Gateway (line 406 in template)  
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### DocumentDB required properties (line 426 in template)  
 
 MasterUsername  

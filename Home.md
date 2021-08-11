@@ -143,7 +143,7 @@ Update requires: Replacement
 
 Tags  
 Any tags to assign to the internet gateway.  
-Required: No  
+**Required: No**  
 Type: List of Tag  
 Update requires: No interruption  
 

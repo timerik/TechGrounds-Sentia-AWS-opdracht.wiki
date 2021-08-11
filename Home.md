@@ -128,11 +128,7 @@ The (AWS) documentation alone was (for us) not sufficient enough to master the w
 
 Below the high-level template. The properties of the resources still needs to further detailed.  
 
-![CF template](https://pastebin.com/archive/yaml)
-
-
-
-
+https://pastebin.com/TGFGwLvq  
 
 
 

@@ -87,7 +87,7 @@ The solution needs to:
 - MongoDB cluster for storing (application)data  
   **Choosen:** DocumentDB will handle this  
 
-- FTP server for document storage. 
+- FTP server for document storage.  
   **Choosen:** sFTP function to upload to DocumentDB  
 
 - cron server; mostly Bash and Python scripts, relevant to a small amount of jobs that need to be executed a few times per day (no more than once per 

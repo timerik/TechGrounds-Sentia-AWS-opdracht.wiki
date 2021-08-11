@@ -129,5 +129,5 @@ The (AWS) documentation alone was (for us) not sufficient enough to master the w
 Antony ter Horst  
 Sandeep Budhram  
 Erik Tim  
-Antonio Geraldo  
+Antonio Gario
 

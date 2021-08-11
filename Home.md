@@ -130,6 +130,14 @@ Below the high-level template. The properties of the resources (starting from li
 
 https://pastebin.com/TGFGwLvq  
 
+### VPC required properties  
+
+CidrBlock  
+The primary IPv4 CIDR block for the VPC.  
+Required: Yes  
+Type: String  
+Update requires: Replacement  
+
 
 ## Team We Are The Champions - Cloud cohort5
 

@@ -95,7 +95,7 @@ The solution needs to:
   **Choosen:** Lambda function to handle cron  
 
 - There is a **hard requirement** for exporting all application and infrastructure logs to an ElasticSearch Cluster.  
-  _Modification was that TechGrounds not supports ElasticSearch cluster; instead DynamoDB was proposed._ 
+  _Modification was that TechGrounds not supports ElasticSearch cluster; instead DynamoDB was proposed._  
   **Choosen:** using of AWS Althena and AWS QuickSight **(not explicitly discussed with the Product Owner)**  
 
 - The customer needs to have access to the Kibana dashboard within their headquarters but the cluster/dashboard should not be publically accessible.  

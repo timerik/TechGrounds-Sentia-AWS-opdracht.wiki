@@ -102,7 +102,7 @@ The solution needs to:
   **Choosen:** VirtualPrivateGateway (VPG) to enable only customer to access the **QuickSight dashboard.**  
    
 - Environment isolation is important, but some shared services would be acceptable if they result in major cost reduction. 
-  The customer currently has 3 environements, namely Test, Acceptance and Production.
+  The customer currently has 3 environements, namely Test, Acceptance and Production.  
   **Choosen:** The Test, Acceptance and Production environments are build in CloudFormation and initially an exact copy of eachother. Via parameters/tags 
     in the CF template can be chosen which environment to deploy.  
 

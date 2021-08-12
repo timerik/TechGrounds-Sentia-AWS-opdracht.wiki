@@ -37,20 +37,7 @@ Team     -                              your team name here
 _Above tagging is only applicable when the TG EDU AWS environment is used. It's not applicable when using your own AWS account.__
 
 _Deliverables:_
-The deliverables are listed in the assignment in github. Additionally, your team has to do a short presentation (ca. 10-15 mins) on the final product at the end of the third week.
-
-***
-
-## High level design![](https://nl.pinterest.com/pin/513903007479631372/)
-
-See the picture below:
-
-![Designplaatje devops project](https://i.imgur.com/0QNGyIx.jpeg)
-
-
-This is what it looks like in CloudFormation:
-
-![Plaatje in CloudFormation](https://i.imgur.com/ABPNlF1.png)
+The deliverables are listed in the assignment in github. Additionally, your team has to do a short presentation (ca. 10-15 mins) on the final product at the end of the third week.  
 
 
 ## Design considerations
@@ -136,7 +123,7 @@ _The (AWS) documentation alone was (for us) not sufficient enough to master the 
  2. AWS CloudFormation Masterclass for more detailed information; https://www.udemy.com/course/aws-cloudformation-master-class/    
 
 
-## High level design![](https://nl.pinterest.com/pin/513903007479631372/)
+## High level design  
 
 See the picture below: 
 
@@ -147,14 +134,7 @@ This is what it looks like in CloudFormation:
 
 ![Plaatje in CloudFormation](https://i.imgur.com/ABPNlF1.png)
 
-
-
-
-
-
-
-
-
+  
 ## CloudFormation Template  
 
 Below the high-level template. The properties of the resources (starting from line 393) still needs to be further detailed.  

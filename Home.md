@@ -122,6 +122,13 @@ Amazon DocumentDB (with MongoDB compatibility) is a database service that is pur
 
 _CloudWatch:_  
 
+_Lambda (EventAnalyser), Althena and QuickSight_  
+
+_Lambda (Cronjobs)_  
+
+
+
+
 
 
 ## Approach

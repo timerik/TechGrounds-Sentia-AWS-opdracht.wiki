@@ -130,6 +130,12 @@ Below the high-level template. The properties of the resources (starting from li
 
 https://pastebin.com/TGFGwLvq  
 
+
+## In template required properties  
+
+See AWS documentation which properties per resource are required: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/  
+
+
 ### VPC required properties (line 395 in template)    
 
 CidrBlock  
@@ -148,13 +154,10 @@ Type: List of Tag
 Update requires: No interruption  
 
 
-### BeanStalkApp required oroperties (line 414 in template)  
+### BeanStalkApp required properties (line 414 in template)  
 
 No required properties  
 
-
-
-      
 
 ### DocumentDB required properties (line 426 in template)  
 
@@ -167,6 +170,10 @@ Cannot be a reserved word for the chosen database engine
 **Required: Conditional**  
 Type: String  
 Update requires: Replacement  
+
+
+### SubnetDocDB required properties (line 456 in template)  
+
 
 
 ## Team We Are The Champions - Cloud cohort5

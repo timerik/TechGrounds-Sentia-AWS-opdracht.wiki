@@ -139,7 +139,7 @@ Type: String
 Update requires: Replacement  
 
 
-### Internet Gateway (line 406 in template)  
+### Internet Gateway required properties (line 406 in template)  
 
 Tags  
 Any tags to assign to the internet gateway.  
@@ -147,6 +147,14 @@ Any tags to assign to the internet gateway.
 Type: List of Tag  
 Update requires: No interruption  
 
+
+### BeanStalkApp required oroperties (line 414 in template)  
+
+No required properties  
+
+
+
+      
 
 ### DocumentDB required properties (line 426 in template)  
 

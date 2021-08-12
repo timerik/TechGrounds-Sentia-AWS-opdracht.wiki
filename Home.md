@@ -114,6 +114,15 @@ The solution needs to:
 **Lambda (EventAnalyser), Althena and QuickSight** -          replaces the ElasticSearch Cluster (DynamoDB) and Kibana/Grafana dashboard  
 **Lambda (Cronjobs)** -                                       handling of the cronjobs  
 
+_Beanstalk:_  
+AWS Elastic Beanstalk is a managed service that allows you to upload code of your web application along with environment configurations, which will then allow Elastic Beanstalk to automatically provision and deploy the appropriate and necessary resources required within AWS to make the web application operational.  
+
+_DocumentDB:_  
+Amazon DocumentDB (with MongoDB compatibility) is a database service that is purpose-built for JSON data management at scale, fully managed and integrated with AWS, and enterprise-ready with high durability.  
+
+_CloudWatch:_  
+
+
 
 ## Approach
 

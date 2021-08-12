@@ -119,9 +119,9 @@ The solution needs to:
 
 We spend quite a lot of time on exploring how to build the solution in AWS. There are 2 ways of building: using CDK (code development kit) or building the IaC template using CloudFormation. 
 
-The (AWS) documentation alone was (for us) not sufficient enough to master the way to build this solution in a CF template. That's why we invested in 2 online Udemy AWS courses:
- 1. AWS Cloud Developer (chapter X is about CF)
- 2. AWS CloudFormation Masterclass for more detailed information  
+_The (AWS) documentation alone was (for us) not sufficient enough to master the way to build this solution in a CF template. That's why we invested in 2 online Udemy AWS courses:_
+ 1. AWS Cloud Developer (chapter 18 is about CF); https://www.udemy.com/course/aws-certified-developer-associate-dva-c01/
+ 2. AWS CloudFormation Masterclass for more detailed information; https://www.udemy.com/course/aws-cloudformation-masterclass/  
 
 
 ## CloudFormation Template  

@@ -133,7 +133,7 @@ https://pastebin.com/TGFGwLvq
 
 ## In template required properties  
 
-See AWS documentation which properties per resource are required: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/  
+See AWS documentation which properties per resource are required: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-template-resource-type-ref.html  
 
 
 ### VPC required properties (line 395 in template)    

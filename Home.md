@@ -227,9 +227,38 @@ Update requires: No interruption
 **ToDo**  
 
 
+### sFTPS3 required properties (line 662 in template)  
+**ToDo**  
 
 
+### S3IntelligentTiering required properties (line 675 in template)  
+**ToDo**  
 
+
+### S3BucketPolicy required properties (line 706 in template)  
+**ToDo**  
+
+
+### SecurityGroupBeanstalk80 required properties (line 714 in template)  
+**ToDo**  
+
+
+### SecurityGroupExternal required properties (line 729 in template)  
+**ToDo**  
+
+
+###  EC2VPCG1AZ68 required properties (line 744 in template)  
+**ToDo**  
+
+
+###  EC2NG4C36O required properties (line 752 in template)  
+**ToDo**  
+
+
+###  EC2VPCG3540Q required properties (line 762 in template)  
+**ToDo**  
+  
+  
 ## Team We Are The Champions - Cloud cohort5
 
 **Team-members:**  

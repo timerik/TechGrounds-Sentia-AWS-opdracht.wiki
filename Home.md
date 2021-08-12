@@ -174,6 +174,17 @@ Update requires: Replacement
 
 ### SubnetDocDB required properties (line 456 in template)  
 
+DBSubnetGroupDescription  
+The description for the subnet group  
+**Required: Yes**  
+Type: String  
+Update requires: No interruption  
+
+SubnetIds  
+The Amazon EC2 subnet IDs for the subnet group  
+**Required: Yes  **
+Type: List of String  
+Update requires: No interruption  
 
 
 ## Team We Are The Champions - Cloud cohort5

@@ -116,11 +116,11 @@ _Lambda (EventAnalyser), Althena and QuickSight:_
 >    your own servers to run these functions. AWS Lambda is a fully managed service that takes care of all the infrastructure for you  
 
 >    _AWS Althena:_  
->    AWS Athena is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL. Athena is serverless, so there is no 
+>    Is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL. Athena is serverless, so there is no 
 >    infrastructure to manage, and you pay only for the queries that you run  
 
 >    _Amazon QuickSight:_  
->    Amazon QuickSight is a scalable, serverless, embeddable, machine learning-powered business intelligence (BI) service built for the cloud. QuickSight 
+>    Is a scalable, serverless, embeddable, machine learning-powered business intelligence (BI) service built for the cloud. QuickSight 
 >    lets you easily create and publish interactive BI dashboards that include Machine Learning-powered insights. QuickSight dashboards can be accessed 
 >    from any device, and seamlessly embedded into your applications, portals, and websites  
 

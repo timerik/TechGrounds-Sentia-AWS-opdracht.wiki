@@ -156,7 +156,7 @@ Update requires: No interruption
 
 ### BeanStalkApp required properties (line 414 in template)  
 
-No required properties  
+**No** required properties  
 
 
 ### DocumentDB required properties (line 426 in template)  
@@ -182,7 +182,7 @@ Update requires: No interruption
 
 SubnetIds  
 The Amazon EC2 subnet IDs for the subnet group  
-**Required: Yes  **
+**Required: Yes**  
 Type: List of String  
 Update requires: No interruption  
 

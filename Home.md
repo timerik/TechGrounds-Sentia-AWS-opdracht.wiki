@@ -187,6 +187,49 @@ Type: List of String
 Update requires: No interruption  
 
 
+### CloudWatchBeanStalk required properties (line 473 in template)  
+**????**  
+
+
+### EventAnalyzerLambda required properties (line 491 in template)  
+**ToDo**  
+
+
+### S3BucketCSV required properties (line 505 in template)  
+**ToDo**  
+
+
+### AthenaCatalog required properties (line 539 in template)  
+**ToDo**  
+
+
+### QuickSightAthena required properties (line 554 in template)  
+**ToDo**  
+
+
+### PrivateSubnetAthena required properties (line 574 in template)  
+**ToDo**  
+
+
+### VPGQuickSight required properties (line 591 in template)  
+**ToDo**  
+
+
+### CustomerGateway required properties (line 603 in template)  
+**ToDo**  
+
+
+### TimeBasedEventsCloudwatch required properties (line 614 in template)  
+**ToDo**  
+
+
+### CronJobsLambda required properties (line 648 in template)  
+**ToDo**  
+
+
+
+
+
 ## Team We Are The Champions - Cloud cohort5
 
 **Team-members:**  

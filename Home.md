@@ -1,4 +1,4 @@
-# Welcome to the TechGrounds-Sentia-AWS-opdracht wiki!
+# Welcome to the TechGrounds-Sentia-AWS-assignment wiki!
 
 **Assignment formulated by TechGrounds:**
 
